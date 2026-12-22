@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dfir-memory-triage-kit"
+version = "0.1.0"
+description = "Zero-runtime-dependency Python 3 DFIR utility kit for RFC 2083 PNG IHDR surgical repair, raw RAM SQLite/credential carving, and Chain-of-Custody IOC reporting."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Gan Kai Hong" }]
+keywords = [
+    "dfir",
+    "memory-forensics",
+    "volatility",
+    "png-repair",
+    "carving",
+    "incident-response",
+    "ioc",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["dfir_triage*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
