@@ -1,5 +1,11 @@
 # `dfir-memory-triage-kit` — Volatile RAM Carver, PNG IHDR Repair & IOC Reporter
 
+
+<!-- gkh-badges -->
+[![CI](https://github.com/Zselyka/dfir-memory-triage-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/Zselyka/dfir-memory-triage-kit/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/Zselyka/dfir-memory-triage-kit?style=flat-square&color=1F4E79)](https://github.com/Zselyka/dfir-memory-triage-kit/releases) [![License: MIT](https://img.shields.io/badge/License-MIT-374151.svg?style=flat-square)](./LICENSE) ![Python](https://img.shields.io/badge/Python-3.10%2B%20%7C%20Zero--Dep-3776AB?style=flat-square) [![Writeup](https://img.shields.io/badge/Case%20Study-khgan.com-1F4E79?style=flat-square)](https://khgan.com/writing/volatility-memory-forensics-investigation/)
+
+> **Companion Technical Case Study**: [Volatility Memory Forensics Writeup](https://khgan.com/writing/volatility-memory-forensics-investigation/) · **Security Policy**: [`SECURITY.md`](./SECURITY.md)
+
 A **zero-runtime-dependency** pure-Python 3 DFIR utility suite built to automate the manual memory-forensics workarounds developed during a `Win7SP1x64` Volatility 2.6.1 investigation (`MemoryDump_Lab6.raw`).
 
 When high-level plugins fail under legacy dependencies (`chromehistory`, `envars`), analysts fall back to raw kernel file carving, process memory dumps, and byte-level artifact repair. This kit turns those ad-hoc shell and hex-editor steps into reproducible, forensically sound Python primitives with full SHA-256 Chain-of-Custody logging.
